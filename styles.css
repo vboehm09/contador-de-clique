@@ -1,0 +1,213 @@
+body {
+    background-color: #2c3e50; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Press Start 2P', cursive;
+    user-select: none; 
+}
+
+
+.console-body {
+    background-color: #dcdcdc; 
+    width: 320px;
+    height: 540px;
+    border-radius: 10px 10px 40px 10px; 
+    box-shadow: 
+        inset -5px -5px 10px rgba(0,0,0,0.1), 
+        10px 10px 30px rgba(0,0,0,0.5); 
+    padding: 30px 20px;
+    position: relative;
+    border-top: 2px solid #fff; 
+}
+
+
+.screen-border {
+    background-color: #555;
+    border-radius: 10px 10px 30px 10px;
+    padding: 25px 30px;
+    position: relative;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.brand-text {
+    color: #999;
+    font-size: 10px;
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.power-led {
+    width: 8px;
+    height: 8px;
+    background-color: #f00;
+    border-radius: 50%;
+    position: absolute;
+    top: 40%;
+    left: 10px;
+    box-shadow: 0 0 5px #f00;
+    opacity: 0.3;
+    transition: opacity 0.2s;
+}
+
+.power-led.on {
+    opacity: 1;
+}
+
+.screen {
+    background-color: #8bac0f; 
+    border: 3px solid #4f5a2a;
+    height: 120px;
+    box-shadow: inset 3px 3px 5px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    color: #0f380f; 
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+}
+
+.numbers {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+#contador {
+    font-size: 35px;
+}
+
+#recorde {
+    font-size: 15px;
+}
+
+
+.controls-area {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+
+.d-pad {
+    position: relative;
+    width: 90px;
+    height: 90px;
+}
+
+.d-pad-h, .d-pad-v {
+    background-color: #333;
+    position: absolute;
+    border-radius: 3px;
+    box-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+}
+
+.d-pad-h { width: 90px; height: 30px; top: 30px; left: 0; }
+.d-pad-v { width: 30px; height: 90px; top: 0; left: 30px; }
+.d-pad-center { 
+    background: radial-gradient(circle, #222 10%, transparent 20%);
+    width: 30px; height: 30px; position: absolute; top: 30px; left: 30px; z-index: 2; 
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    transform: rotate(-20deg); 
+}
+
+.btn-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.round-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background-color: #9c27b0;
+    box-shadow: 
+        2px 2px 0 #5e166b,
+        4px 4px 5px rgba(0,0,0,0.3); 
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.round-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0 0 0 #5e166b, inset 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.btn-wrapper label {
+    margin-top: 8px;
+    color: #444;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.option-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.pill-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pill-btn {
+    width: 50px;
+    height: 15px;
+    background-color: #666;
+    border: none;
+    border-radius: 10px;
+    transform: rotate(-20deg);
+    box-shadow: 1px 1px 0 #333;
+    cursor: pointer;
+}
+
+.pill-btn:active {
+    transform: rotate(-20deg) translate(1px, 1px);
+    box-shadow: none;
+}
+
+.pill-wrapper label {
+    margin-top: 8px;
+    font-size: 10px;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+.speaker-grill {
+    display: flex;
+    gap: 5px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    transform: rotate(-25deg);
+}
+
+.speaker-grill span {
+    width: 6px;
+    height: 40px;
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 3px;
+    box-shadow: inset 1px 1px 2px rgba(0,0,0,0.2);
+}

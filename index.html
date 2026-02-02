@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroClicker 9000</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="console-body">
+        <div class="screen-border">
+            <div class="power-led"></div>
+            <span class="brand-text">NINTENDO-ISH</span>
+            <div class="screen" id="tela">
+                <div class="header">
+                    <span>SCORE</span>
+                    <span>HI-SCORE</span>
+                </div>
+                <div class="numbers">
+                    <span id="contador">000</span>
+                    <span id="recorde">000</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-area">
+            
+            <div class="d-pad">
+                <div class="d-pad-h"></div>
+                <div class="d-pad-v"></div>
+                <div class="d-pad-center"></div>
+            </div>
+
+            <div class="action-buttons">
+                <div class="btn-wrapper">
+                    <button class="round-btn btn-b" onclick="alterar(-1)"></button>
+                    <label>B</label>
+                </div>
+                <div class="btn-wrapper">
+                    <button class="round-btn btn-a" onclick="alterar(1)"></button>
+                    <label>A</label>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="option-buttons">
+            <div class="pill-wrapper">
+                <button class="pill-btn" onclick="zerar()"></button>
+                <label>SELECT</label>
+            </div>
+            <div class="pill-wrapper">
+                <button class="pill-btn" onclick="animarTela()"></button>
+                <label>START</label>
+            </div>
+        </div>
+        
+        <div class="speaker-grill">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
